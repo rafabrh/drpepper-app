@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doctor Pepper — aplicativo drpepper</title>
+  <meta name="description" content="Página oficial do aplicativo drpepper, usado exclusivamente pelo dono do canal Doctor Pepper para publicar Shorts no YouTube.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://rafabrh.github.io/drpepper-app/">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo / Skip to content</a>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" width="56" height="56" alt="Logo do canal Doctor Pepper">
+        <span class="brand-text">
+          <strong>Doctor Pepper</strong>
+          <span>App drpepper</span>
+        </span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="https://www.youtube.com/@drpepper-j2k">YouTube</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Canal de política brasileira</p>
+        <h1>Doctor Pepper</h1>
+        <p class="lede">Shorts de política brasileira: o que está em alta, com contexto e fontes, em poucos segundos.</p>
+      </div>
+      <img class="logo-lg" src="logo.png" width="132" height="132" alt="Logo redondo do Doctor Pepper, com o nome do canal em creme sobre fundo vinho e anel dourado">
+    </section>
+
+    <div class="lang-switch" aria-label="Idioma">
+      <a href="#pt">Português</a>
+      <a href="#en">English</a>
+    </div>
+
+    <article id="pt" lang="pt-BR">
+      <div class="panel">
+        <h2>O canal</h2>
+        <p>O <strong>Doctor Pepper</strong> (<a href="https://www.youtube.com/@drpepper-j2k">@drpepper-j2k</a>) é um canal do YouTube dedicado exclusivamente a Shorts de política brasileira — Planalto, Congresso, STF, eleições, governadores, partidos e figuras públicas do noticiário.</p>
+        <p>Cada vídeo contextualiza o fato do momento, explica por que importa e aponta as fontes, para o espectador entender o que está em jogo, e não só o recorte da notícia.</p>
+        <p class="cta-row">
+          <a class="btn" href="https://www.youtube.com/@drpepper-j2k">Assistir no YouTube</a>
+          <a class="btn secondary" href="privacidade.html">Política de Privacidade</a>
+        </p>
+      </div>
+
+      <div class="panel">
+        <h2>O aplicativo “drpepper”</h2>
+        <p>Esta é a página inicial do aplicativo OAuth <strong>drpepper</strong>, usado <strong>exclusivamente pelo dono</strong> do canal Doctor Pepper para publicar Shorts no próprio canal, por meio da <a href="https://developers.google.com/youtube/v3">YouTube Data API</a>.</p>
+        <p>O aplicativo não é uma plataforma aberta ao público. Ele não oferece login para terceiros, não coleta dados de outras pessoas e não acessa canais que não sejam o do próprio dono.</p>
+        <h3>O que o aplicativo faz</h3>
+        <ul>
+          <li>Autoriza, com a conta Google dona do canal, o envio de Shorts para o canal Doctor Pepper.</li>
+          <li>Envia o arquivo de vídeo e os metadados (título, descrição, categoria, classificação etária e selo de conteúdo gerado por IA).</li>
+          <li>Lê informações do próprio canal e dos vídeos já publicados, por exemplo para confirmar que a autorização é do canal certo e para mencionar o Short anterior na descrição.</li>
+        </ul>
+        <h3>Escopos da API do Google que o aplicativo solicita</h3>
+        <ul>
+          <li><span class="scope">https://www.googleapis.com/auth/youtube.upload</span> — publicar vídeos no canal autorizado.</li>
+          <li><span class="scope">https://www.googleapis.com/auth/youtube.readonly</span> — ler dados do canal e dos vídeos já publicados.</li>
+        </ul>
+        <p>Detalhes sobre acesso, uso, armazenamento e revogação estão na <a href="privacidade.html">Política de Privacidade</a> e nos <a href="termos.html">Termos de Serviço</a>.</p>
+      </div>
+
+      <p class="meta">Contato: <a href="mailto:thedocpepp@gmail.com">thedocpepp@gmail.com</a>. Última atualização: 27 de novembro de 2026.</p>
+    </article>
+
+    <hr class="lang-break">
+
+    <article id="en" lang="en">
+      <p class="eyebrow">Brazilian politics channel</p>
+      <h2>About Doctor Pepper</h2>
+      <p class="lede">Short-form videos on Brazilian politics: what is trending, with context and sources, in a few seconds.</p>
+      <div class="panel">
+        <h3>The channel</h3>
+        <p><strong>Doctor Pepper</strong> (<a href="https://www.youtube.com/@drpepper-j2k">@drpepper-j2k</a>) is a YouTube channel devoted exclusively to Shorts about Brazilian politics — the presidency, Congress, the Supreme Court, elections, governors, parties, and public figures in the news.</p>
+        <p>Each video places the day’s fact in context, explains why it matters, and cites sources, so viewers can understand what is at stake, not only the clip itself.</p>
+        <p class="cta-row">
+          <a class="btn" href="https://www.youtube.com/@drpepper-j2k">Watch on YouTube</a>
+          <a class="btn secondary" href="privacidade.html">Privacy Policy</a>
+        </p>
+      </div>
+      <div class="panel">
+        <h3>The “drpepper” app</h3>
+        <p>This is the homepage of the OAuth application <strong>drpepper</strong>. It is used <strong>exclusively by the owner</strong> of the Doctor Pepper channel to publish Shorts to that same channel through the <a href="https://developers.google.com/youtube/v3">YouTube Data API</a>.</p>
+        <p>The app is not an open platform. It does not offer sign-in to other people, does not collect third-party data, and does not access any channel other than the owner’s.</p>
+        <h3>What the app does</h3>
+        <ul>
+          <li>With the Google account that owns the channel, it authorizes uploads of Shorts to Doctor Pepper.</li>
+          <li>It submits the video file and metadata (title, description, category, made-for-kids setting, and the AI-generated content label).</li>
+          <li>It reads information about the owner’s own channel and already published videos, for example to confirm that the authorized channel is the right one and to mention the previous Short in a description.</li>
+        </ul>
+        <h3>Google API scopes requested by the app</h3>
+        <ul>
+          <li><span class="scope">https://www.googleapis.com/auth/youtube.upload</span> — upload videos to the authorized channel.</li>
+          <li><span class="scope">https://www.googleapis.com/auth/youtube.readonly</span> — read the authorized channel and its published videos.</li>
+        </ul>
+        <p>Details on access, use, storage, and revocation are in the <a href="privacidade.html">Privacy Policy</a> and the <a href="termos.html">Terms of Service</a>.</p>
+      </div>
+      <p class="meta">Contact: <a href="mailto:thedocpepp@gmail.com">thedocpepp@gmail.com</a>. Last updated: 27 November 2026.</p>
+    </article>
+
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="index.html">Início</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="termos.html">Termos de Serviço</a>
+        <a href="https://www.youtube.com/@drpepper-j2k">Canal no YouTube</a>
+        <a href="mailto:thedocpepp@gmail.com">thedocpepp@gmail.com</a>
+      </nav>
+      <p>© 2026 Doctor Pepper. Aplicativo de uso exclusivo do dono do canal.</p>
+    </div>
+  </footer>
+</body>
+</html>
